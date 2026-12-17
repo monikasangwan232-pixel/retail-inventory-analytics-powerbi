@@ -4,8 +4,6 @@ An interactive Power BI dashboard that summarises inventory and sales
 performance for a catalogue of about 1,000 products across 8 categories
 and 10 suppliers.
 
-![Dashboard preview](dashboard-preview.png)
-
 ## Objective
 Give inventory and category teams a single-page view of stock health,
 supplier inventory, category demand and best-selling products to support
