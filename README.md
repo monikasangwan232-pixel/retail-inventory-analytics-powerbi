@@ -40,7 +40,6 @@ cards → build charts → design layout → review and save.
 
 ## Files
 - `Retail_Inventory_Analytics_Report.pdf`: full project report
-- `dashboard-preview.png`: dashboard screenshot
 
 ## Tools
 Microsoft Power BI
